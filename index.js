@@ -11,7 +11,7 @@ mongoose
   .catch((err) => console.error(err,"in mongo connection"));
 
 app.get("/", (req, res) => {
-  res.send("Hello from Node + Docker + Mongo 🚀 with updated message salim");
+  res.send("Hello from Node + Docker + Mongo 🚀 with updated message");
 });
 app.post("/test", async (req, res) => {
   const doc = await Test.create({ name: "Hello Mongo" });
