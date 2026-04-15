@@ -1,7 +1,9 @@
-import Test from "../models/Test";
+import Test from "../models/Test.js";
 
-
-export const createTest = async (req, res) => {
+export const test = async (_, res) => {
+  res.send("Hello from Node + Docker + Mongo 🚀 with updated message");
+}
+export const createTest = async (_, res) => {
   try {
     const doc = await Test.create({ name: "Hello Mongo" });
     res.json(doc);
@@ -10,7 +12,7 @@ export const createTest = async (req, res) => {
   }
 };
 
-export const getTests = async (req, res) => {
+export const getTests = async (_, res) => {
   try {
     const data = await Test.find();
     res.json(data);
