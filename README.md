@@ -138,7 +138,7 @@ Connect using:
 ```
 mongodb://localhost:27017
 ```
-
+# docker exec -it mongo_db mongosh 
 ---
 
 # 🔄 Development Workflow
